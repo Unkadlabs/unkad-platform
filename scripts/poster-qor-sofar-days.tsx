@@ -27,7 +27,7 @@ const fonts = [
   { name: 'Literata', data: fs.readFileSync(path.join(FONTS_DIR, 'Literata-Bold.ttf')), weight: 700 as const, style: 'normal' as const },
 ];
 
-// Accepted sentences per day, 19 Jul to 21 Sep 2026 (Mogadishu time).
+// Accepted sentences per day, 19 Jul to 21 Sep 2026 (local time).
 // Production, read-only, pulled 21 Sep 2026.
 const DAYS = [1,0,0,0,2,1211,200,129,85,66,199,95,84,38,45,198,77,35,23,32,140,120,27,41,24,23,84,52,50,0,135,22,5,106,11,0,10,0,18,0,94,0,5,40,73,73,8,33,5,88,3,27,1,0,20,0,51,0,3,0,0,101,0,0,0];
 const MAX = Math.max(...DAYS);
